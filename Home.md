@@ -8,7 +8,7 @@
 ## Index
 
 - [Ground Rule](./Ground-Rule)
-<br>
+
 [alex]: https://github.com/haveagood
 [mocha]: https://github.com/sedin2
 [ari]: https://github.com/kiyoesjh
