@@ -1,5 +1,5 @@
 ## Members
-🔙BackEnd: [Alax](Alex), [Mocha](Mocha)
+🔙BackEnd: [Alex](Alex), [Mocha](Mocha)
 <br>
 🍊FrontEnd: [Ari](Ari)
 <br>
@@ -9,8 +9,8 @@
 
 - [Ground Rule](./Ground-Rule)
 
-[alex]: https://github.com/haveagood
-[mocha]: https://github.com/sedin2
-[ari]: https://github.com/kiyoesjh
-[lena]: https://github.com/dev-Lena
+[Alex]: https://github.com/haveagood
+[Mocha]: https://github.com/sedin2
+[Ari]: https://github.com/kiyoesjh
+[Lena]: https://github.com/dev-Lena
 
