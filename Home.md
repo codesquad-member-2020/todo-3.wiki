@@ -1,16 +1,12 @@
 ## Members
-🔙BackEnd: [Alex](Alex), [Mocha](Mocha)
+🔙BackEnd: [Alex](https://github.com/haveagood), [Mocha](https://github.com/sedin2)
 <br>
-🍊FrontEnd: [Ari](Ari)
+🍊FrontEnd: [Ari](https://github.com/kiyoesjh)
 <br>
-🙆🏻‍♀️iOS: Lena [Lena](Lena)
+🙆🏻‍♀️iOS: Lena [Lena](https://github.com/dev-Lena)
+
 
 ## Index
 
 - [Ground Rule](./Ground-Rule)
-
-[Alex]: https://github.com/haveagood
-[Mocha]: https://github.com/sedin2
-[Ari]: https://github.com/kiyoesjh
-[Lena]: https://github.com/dev-Lena
 
