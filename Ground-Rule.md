@@ -1,14 +1,6 @@
 # todo-3
 TODO 리스트 서비스 - 3팀
 
-## Members
-🔙BackEnd: Alex, Mocha
-<br>
-🍊FrontEnd: Ari
-<br>
-🙆🏻‍♀️iOS: Lena
-
-
 ## Commit Message 
 
 ### Form
