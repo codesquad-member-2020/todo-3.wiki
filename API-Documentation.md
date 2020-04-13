@@ -28,12 +28,13 @@ Table| ID | colName | deleted | cards
 ### Card 생성 요청
 
 - 메소드 : Post
-- API : /cols/{colId}/cards
-- EX) POST http://15.164.78.121/cols/{colId}/cards?colId=1
+- API : /api/cards
+- EX) POST http://15.164.78.121/api/cards
 
-BODY
+Request Body (요청 예시)
 ```
 {
+        "colName" : "To Do",
 	"row" : 5,
 	"title" : "title",
 	"contents" : "content",
