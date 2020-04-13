@@ -43,3 +43,30 @@
 
 ![image](https://user-images.githubusercontent.com/53131108/79140504-10c39700-7df3-11ea-8f2e-9cf3a27659e2.png)
 *Fig. 2: Token existed*
+
+
+### 코드
+```
+public class LoginInterceptor extends HandlerInterceptorAdapter {
+
+    private String TOKEN_KEY_IN_HEADER = "token";
+```
+- FrontEnd와 iOS에서 Header에 담아 보내는 "token" : "token_key"
+```
+    @Override
+    public boolean preHandle(HttpServletRequest request, HttpServletResponse response, Object handler) {
+        String givenToken = request.getHeader(TOKEN_KEY_IN_HEADER);
+
+        if(givenToken == null){
+            log.debug("There is no token");
+            return false;
+        }
+
+        JwtTokenDecode jwtTokenDecode = new JwtTokenDecode();
+
+        return jwtTokenDecode.checkJwt(givenToken);
+    }
+```
+- request의 getHeader() 메소드를 사용하여 FrontEnd와 iOS에서 담아준 token을 받아온다.
+- token이 비어있으면 false를 반환 하여 preHandle에서 요청이 끝난다.
+- token이 들어있으면 JwtTokenDecode를 이용하여 token을 검증한다.
