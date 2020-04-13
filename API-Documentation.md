@@ -29,7 +29,7 @@ Table| ID | colName | deleted | cards
 
 - 메소드 : Post
 - API : /cols/{colId}/cards
-- EX) POST http://localhost:8080/cols/{colId}/cards?colId=1
+- EX) POST http://15.164.78.121/cols/{colId}/cards?colId=1
 
 BODY
 ```
