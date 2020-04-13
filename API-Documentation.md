@@ -11,12 +11,6 @@
 
 ---
 
-### 20 / 04 / 13 API 변경 사항
-
-### Token 생성 요청(로그인 같은 기능)
-
-- 메소드 : Post
-- API : /api/requestToken
 
 Table| ID | colName | deleted | cards
 ---|:---:|:---:|:---:|:---:|
@@ -24,6 +18,12 @@ Table| ID | colName | deleted | cards
 `col` | 2 | "In Progress" | false | List<Card>| `col`
 `col` | 3 | "Done" | false | List<Card>| `col`
 
+### 20 / 04 / 13 API 변경 사항
+
+### Token 생성 요청(로그인 같은 기능)
+
+- 메소드 : Post
+- API : /api/requestToken
 
 ### Card 생성 요청
 
