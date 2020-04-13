@@ -1,8 +1,8 @@
 ### API Documentation
 
-> [API 문서](http://15.164.78.121:8080/swagger-ui.html)
-
 ## Default URL = http://15.164.78.121
+
+> [API 문서](http://15.164.78.121:8080/swagger-ui.html)
 
 > API 변경사항 히스토리를 기록합니다
 > * 날짜
@@ -10,6 +10,7 @@
 > * 코멘트
 
 ---
+
 20 / 04 / 13 API 변경 사항
 
 ### Token 생성 요청(로그인 같은 기능)
