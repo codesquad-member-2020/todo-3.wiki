@@ -155,29 +155,29 @@ Response
 
 ### Column별로 Card 데이터 요청
 
-- 메소드 : Delete
-- API : /api/cards
-
-
-Request Body (요청 예시)
-```
-{
-	"id" : 1
-}
-```
+- 메소드 : Get
+- API : /api/columns/{columnName}
+- columnName example : 1. To Do 2. To_Do
 
 Response
 ```
 {
-    "responseMessage": "Delete data is Success",
+    "responseMessage": "Column data is Success",
     "responseData": {
-        "id": 1,
-        "row": 2,
-        "title": "title1",
-        "contents": "contents1",
-        "writer": "todo3people",
-        "deleted": true,
-        "writtenTime": "2020-04-13T14:18:49"
+        "id": 2,
+        "colName": "In Progress",
+        "deleted": false,
+        "cards": [
+            {
+                "id": 4,
+                "row": 1,
+                "title": "title1",
+                "contents": "contents1",
+                "writer": "todo3people",
+                "deleted": false,
+                "writtenTime": "2020-04-13T14:18:49"
+            }
+        ]
     }
 }
 ```
