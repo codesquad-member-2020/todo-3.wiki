@@ -34,7 +34,12 @@
 
 - FrontEnd와 iOS쪽에선 이 token을 header에 담아서 api를 호출 하게 된다.
 - Token이 비어있으면 api를 호출해도 원하는 결과를 받지 못한다.
+![image](https://user-images.githubusercontent.com/53131108/79140438-f5f12280-7df2-11ea-85c6-00c31495c0ca.png)
+*Fig. 1: Token not existed*
 
 ### 3.
 - api를 호출 하게 되면 AOP에서 먼저 header에서 token이 비어있는지 체크 -> 비었다면 controller 호출 X
 - token이 유효한지 검사 -> 유효하다면 controller를 호출
+
+![image](https://user-images.githubusercontent.com/53131108/79140504-10c39700-7df3-11ea-8f2e-9cf3a27659e2.png)
+*Fig. 2: Token existed*
