@@ -18,6 +18,13 @@
 - 메소드 : Post
 - API : /api/requestToken
 
+Table| ID | colName | deleted | cards
+---|:---:|:---:|:---:|:---:|
+`col` | 1 | "To Do" | false | List<Card>| `col`
+`col` | 2 | "In Progress" | false | List<Card>| `col`
+`col` | 3 | "Done" | false | List<Card>| `col`
+
+
 ### Card 생성 요청
 
 - 메소드 : Post
