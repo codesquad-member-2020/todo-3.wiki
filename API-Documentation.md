@@ -57,10 +57,40 @@ Response
   }
 }
 ```
+
+
 ### Card 수정 요청
 
 - 메소드 : Put
 - API : /api/cards
+
+Request Body (요청 예시)
+```
+{
+        "colName" : "To Do",
+	"row" : 5,
+	"title" : "changeTitle",
+	"contents" : "changeContent",
+	"writer" : "alex"
+}
+```
+
+Response
+```
+{
+    "responseMessage": "Update data is Success",
+    "responseData": {
+        "id": 3,
+        "row": 2,
+        "title": "changeTitle",
+        "contents": "changeContent",
+        "writer": "alex",
+        "deleted": false,
+        "writtenTime": "2020-04-13T14:22:27.424"
+    }
+}
+```
+
 
 ### Card 이동 요청
 
