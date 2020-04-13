@@ -21,8 +21,34 @@
 ### Card 생성 요청
 
 - 메소드 : Post
-- API : /api/cards
+- API : /cols/{colId}/cards
+- EX) POST http://localhost:8080/cols/{colId}/cards?colId=1
 
+BODY
+```
+{
+	"row" : 5,
+	"title" : "title",
+	"contents" : "content",
+	"writer" : "mocha"
+}
+```
+
+Response
+```
+{
+  "responseMessage": "Create data is Success",
+  "responseData": {
+    "id": 11,
+    "row": 5,
+    "title": "title",
+    "contents": "content",
+    "writer": "mocha",
+    "deleted": false,
+    "writtenTime": "2020-04-13T22:43:45.296"
+  }
+}
+```
 ### Card 수정 요청
 
 - 메소드 : Put
