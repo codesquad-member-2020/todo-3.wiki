@@ -129,4 +129,28 @@ Response
 - 메소드 : Delete
 - API : /api/cards
 
+
+Request Body (요청 예시)
+```
+{
+	"id" : 1
+}
+```
+
+Response
+```
+{
+    "responseMessage": "Delete data is Success",
+    "responseData": {
+        "id": 1,
+        "row": 2,
+        "title": "title1",
+        "contents": "contents1",
+        "writer": "todo3people",
+        "deleted": true,
+        "writtenTime": "2020-04-13T14:18:49"
+    }
+}
+```
+
 ### 20 / 04 / 14 API 변경 사항
