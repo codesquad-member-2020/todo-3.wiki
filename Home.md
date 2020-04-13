@@ -10,3 +10,4 @@
 
 - [Ground Rule](./Ground-Rule)
 - [API Documentation](./API-Documentation)
+- [Information Sharing](./Information-Sharing)
