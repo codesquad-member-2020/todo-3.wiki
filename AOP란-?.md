@@ -30,7 +30,7 @@
 
 ### 2.
 - 각 userId에 따른 JWT를 이용하여 token을 부여한다.
-- 우리 프로젝트는 로그인에 대한 요구사항은 없으므로 FrontEnd와 iOS와 userId를 정해서 요청
+- 우리 프로젝트는 로그인에 대한 요구사항은 없으므로 FrontEnd와 iOS에서 userId를 정해서 요청
 
 - FrontEnd와 iOS쪽에선 이 token을 header에 담아서 api를 호출 하게 된다.
 - Token이 비어있으면 api를 호출해도 원하는 결과를 받지 못한다.
