@@ -71,3 +71,5 @@ Response
 
 - 메소드 : Delete
 - API : /api/cards
+
+### 20 / 04 / 14 API 변경 사항
