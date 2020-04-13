@@ -97,6 +97,33 @@ Response
 - 메소드 : Post
 - API : /api/cards/move
 
+Request Body (요청 예시)
+```
+{
+	"originColName" : "To Do",
+	"originRow" : 1,
+	"destinationColName" : "Done",
+	"destinationRow" : "2"
+}
+```
+
+Response
+```
+{
+    "responseMessage": "Move data is Success",
+    "responseData": {
+        "id": 1,
+        "row": 2,
+        "title": "title1",
+        "contents": "contents1",
+        "writer": "todo3people",
+        "deleted": false,
+        "writtenTime": "2020-04-13T14:18:49"
+    }
+}
+```
+
+
 ### Card 삭제 요청
 
 - 메소드 : Delete
