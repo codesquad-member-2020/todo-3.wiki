@@ -99,7 +99,7 @@ Table| ID | colName | deleted | cards
 
     - Method : GET
 
-    - RequestAPI : http://15.164.78.121/api/columns/{columnName}
+    - RequestAPI : http://15.164.78.121/api/columns/{columnId}
 
     - RequestBody : NONE
 
@@ -159,7 +159,7 @@ Table| ID | colName | deleted | cards
 
     - Method : POST
 
-    - RequestAPI : http://15.164.78.121/api/cards
+    - RequestAPI : http://15.164.78.121/api/columns/{columnsId}/cards
 
     - RequestBody
 
@@ -194,7 +194,7 @@ Table| ID | colName | deleted | cards
 
     - Method : PUT
 
-    - RequestAPI : http://15.164.78.121/api/cards/{cardId}
+    - RequestAPI : http://15.164.78.121/api/columns/{columnId}/cards/{cardId}
 
     - RequestBody
 
@@ -225,10 +225,10 @@ Table| ID | colName | deleted | cards
         
 
 6. MOVE CARD (카드 이동)
-
+    - URL에 옴길 card의 id와 해당 card가 위치한 컬럼의 id를 URL에 넣어 요청
     - Method : PATCH
 
-    - RequestAPI : http://15.164.78.121/api/cards/{cardId}
+    - RequestAPI : http://15.164.78.121/api/columns/{columnId}/cards/{cardId}
 
     - RequestBody
 
@@ -262,7 +262,7 @@ Table| ID | colName | deleted | cards
 
     - Method : DELETE
 
-    - RequestAPI : http://15.164.78.121/api/cards/{cardId}
+    - RequestAPI : http://15.164.78.121/api/columns/{columnId}/cards/{cardId}
 
     - RequestBody : None
 
