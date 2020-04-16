@@ -100,6 +100,7 @@ Table| ID | colName | deleted | cards
     - Method : GET
 
     - RequestAPI : http://15.164.78.121/api/columns/{columnId}
+    - EX) "To Do" column 요청 -> http://15.164.78.121/api/columns/1
 
     - RequestBody : NONE
 
@@ -160,14 +161,15 @@ Table| ID | colName | deleted | cards
     - Method : POST
 
     - RequestAPI : http://15.164.78.121/api/columns/{columnId}/cards
+    - Ex) "To Do" column에 card 추가 -> http://15.164.78.121/api/columns/1/cards
 
     - RequestBody
 
         ```Json
         {
-            "colName" : "To Do"
-        	"title" : "title",
-        	"contents" : "contents"
+            "colName" : "To Do",
+            "title" : "title",
+            "contents" : "contents"
         }
         ```
 
@@ -195,6 +197,7 @@ Table| ID | colName | deleted | cards
     - Method : PUT
 
     - RequestAPI : http://15.164.78.121/api/columns/{columnId}/cards/{cardId}
+    - Ex) "To Do" column의 카드 수정 -> http://15.164.78.121/api/columns/1/cards/2
 
     - RequestBody
 
@@ -229,12 +232,14 @@ Table| ID | colName | deleted | cards
     - Method : PATCH
 
     - RequestAPI : http://15.164.78.121/api/columns/{columnId}/cards/{cardId}
+    - Ex) "Done" column의 카드를 "To Do" column의 2번째로 보내는 요청
+    - http://15.164.78.121/api/columns/3/cards/3
 
     - RequestBody
 
         ```Json
         {
-        	"destinationCol" : "To Do",
+        	"destinationId" : "1",
         	"destinationRow" : "2"
         }
         ```
@@ -263,7 +268,7 @@ Table| ID | colName | deleted | cards
     - Method : DELETE
 
     - RequestAPI : http://15.164.78.121/api/columns/{columnId}/cards/{cardId}
-
+    - Ex) "In Progress" column의 카드 삭제 요청 -> http://15.164.78.121/api/columns/2/cards/3
     - RequestBody : None
 
     - ResponseBody
