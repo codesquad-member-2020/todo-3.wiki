@@ -18,168 +18,269 @@ Table| ID | colName | deleted | cards
 `col` | 2 | "In Progress" | false | List<Card>| `col`
 `col` | 3 | "Done" | false | List<Card>| `col`
 
-### 20 / 04 / 13 API 변경 사항
+# 20/04/16 API 문서 정리
 
-### Token 생성 요청(로그인 같은 기능)
-
-- 메소드 : Post
-- API : /api/requestToken
-
-### Card 생성 요청
-
-- 메소드 : Post
-- API : /api/cards
-- EX) POST http://15.164.78.121/api/cards
-
-Request Body (요청 예시)
-```
-{
-        "colName" : "To Do",
-	"row" : 5,
-	"title" : "title",
-	"contents" : "content",
-	"writer" : "mocha"
-}
-```
-
-Response
-```
-{
-  "responseMessage": "Create data is Success",
-  "responseData": {
-    "id": 11,
-    "row": 5,
-    "title": "title",
-    "contents": "content",
-    "writer": "mocha",
-    "deleted": false,
-    "writtenTime": "2020-04-13T22:43:45.296"
-  }
-}
-```
+## 아직 서버에 올리지 않았습니다!!
 
 
-### Card 수정 요청
 
-- 메소드 : Put
-- API : /api/cards
+1. SHOW CARD (카드 전체 출력)
 
-Request Body (요청 예시)
-```
-{
-        "colName" : "To Do",
-	"row" : 5,
-	"title" : "changeTitle",
-	"contents" : "changeContent",
-	"writer" : "alex"
-}
-```
+    - Method : GET
 
-Response
-```
-{
-    "responseMessage": "Update data is Success",
-    "responseData": {
-        "id": 3,
-        "row": 2,
-        "title": "changeTitle",
-        "contents": "changeContent",
-        "writer": "alex",
-        "deleted": false,
-        "writtenTime": "2020-04-13T14:22:27.424"
-    }
-}
-```
+    - RequestAPI : http://15.164.78.121/api/cards/show
 
+    - RequestBody : NONE
 
-### Card 이동 요청
+    - ResponseBody
 
-- 메소드 : Post
-- API : /api/cards/move
+        ```Json
+        {
+            "responseMessage": "Show data is Success",
+            "responseData": [
+                {
+                    "id": 1,
+                    "colName": "To Do",
+                    "categoryName": "todo",
+                    "deleted": false,
+                    "cards": [
+                        {
+                            "id": 3,
+                            "row": 1,
+                            "title": "title3",
+                            "contents": "contents3",
+                            "writer": "todo3people",
+                            "deleted": false,
+                            "writtenTime": "2020-04-15T22:22:50"
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "colName": "In Progress",
+                    "categoryName": "doing",
+                    "deleted": false,
+                    "cards": [
+                        {
+                            "id": 4,
+                            "row": 1,
+                            "title": "title1",
+                            "contents": "contents1",
+                            "writer": "todo3people",
+                            "deleted": false,
+                            "writtenTime": "2020-04-15T22:22:50"
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "colName": "Done",
+                    "categoryName": "done",
+                    "deleted": false,
+                    "cards": [
+                        {
+                            "id": 2,
+                            "row": 1,
+                            "title": "title2",
+                            "contents": "contents2",
+                            "writer": "todo3people",
+                            "deleted": false,
+                            "writtenTime": "2020-04-15T22:22:50"
+                        }
+                    ]
+                }
+            ]
+        }
+        ```
 
-Request Body (요청 예시)
-```
-{
-	"originColName" : "To Do",
-	"originRow" : 1,
-	"destinationColName" : "Done",
-	"destinationRow" : "2"
-}
-```
+        
 
-Response
-```
-{
-    "responseMessage": "Move data is Success",
-    "responseData": {
-        "id": 1,
-        "row": 2,
-        "title": "title1",
-        "contents": "contents1",
-        "writer": "todo3people",
-        "deleted": false,
-        "writtenTime": "2020-04-13T14:18:49"
-    }
-}
-```
+2. SHOW COLUMN (컬럼 하나 출력)
 
+    - Method : GET
 
-### Card 삭제 요청
+    - RequestAPI : http://15.164.78.121/api/columns/{columnName}
 
-- 메소드 : Delete
-- API : /api/cards
+    - RequestBody : NONE
 
+    - ResponseBody
 
-Request Body (요청 예시)
-```
-{
-	"id" : 1
-}
-```
-
-Response
-```
-{
-    "responseMessage": "Delete data is Success",
-    "responseData": {
-        "id": 1,
-        "row": 2,
-        "title": "title1",
-        "contents": "contents1",
-        "writer": "todo3people",
-        "deleted": true,
-        "writtenTime": "2020-04-13T14:18:49"
-    }
-}
-```
-
-### Column별로 Card 데이터 요청
-
-- 메소드 : Get
-- API : /api/columns/{columnName}
-- columnName example : 1. To Do 2. To_Do
-
-Response
-```
-{
-    "responseMessage": "Column data is Success",
-    "responseData": {
-        "id": 2,
-        "colName": "In Progress",
-        "deleted": false,
-        "cards": [
-            {
-                "id": 4,
-                "row": 1,
-                "title": "title1",
-                "contents": "contents1",
-                "writer": "todo3people",
+        ```Json
+        {
+            "responseMessage": "Column data is Success",
+            "responseData": {
+                "id": 1,
+                "colName": "To Do",
+                "categoryName": "todo",
                 "deleted": false,
-                "writtenTime": "2020-04-13T14:18:49"
+                "cards": [
+                    {
+                        "id": 3,
+                        "row": 1,
+                        "title": "title3",
+                        "contents": "contents3",
+                        "writer": "todo3people",
+                        "deleted": false,
+                        "writtenTime": "2020-04-15T22:22:50"
+                    }
+                ]
             }
-        ]
-    }
-}
-```
+        }
+        ```
 
-### 20 / 04 / 14 API 변경 사항
+        
+
+3. REQUEST TOKEN (토큰 발급 요청)
+
+    - Method : POST
+
+    - RequestAPI : http://15.164.78.121/api/requestToken
+
+    - RequestBody
+
+        ```Json
+        {
+        	"userId" : "alexId"
+        }
+        ```
+
+    - ResponseBody
+
+        ```Json
+        {
+            "responseMessage": "Login is Success",
+            "responseData": "eyJ0eXAiOiJKV1QiLCJhb......(보안상의 이유로 줄임)"
+        }
+        ```
+
+        
+
+4. ADD CARD (카드 생성)
+
+    - Method : POST
+
+    - RequestAPI : http://15.164.78.121/api/cards
+
+    - RequestBody
+
+        ```Json
+        {
+            "colName" : "To Do"
+        	"title" : "title",
+        	"contents" : "contents"
+        }
+        ```
+
+    - ResponseBody
+
+        ```Json
+        {
+            "responseMessage": "Create data is Success",
+            "responseData": {
+                "id": 14,
+                "row": 5,
+                "title": "alexTitle",
+                "contents": "alexContents",
+                "writer": "alex",
+                "deleted": false,
+                "writtenTime": "2020-04-16T13:16:41.091"
+            }
+        }
+        ```
+
+        
+
+5. UPDATE CARD (카드 수정)
+
+    - Method : PUT
+
+    - RequestAPI : http://15.164.78.121/api/cards/{cardId}
+
+    - RequestBody
+
+        ```Json
+        {
+        	"title" : "alexTitleNewChange",
+        	"contents" : "alexContentsNewChange"
+        }
+        ```
+
+    - ResponseBody
+
+        ```json
+        {
+            "responseMessage": "Update data is Success",
+            "responseData": {
+                "id": 14,
+                "row": 5,
+                "title": "alexTitleNewChange",
+                "contents": "alexContentsNewChange",
+                "writer": "alex",
+                "deleted": false,
+                "writtenTime": "2020-04-16T13:16:41"
+            }
+        }
+        ```
+
+        
+
+6. MOVE CARD (카드 이동)
+
+    - Method : PATCH
+
+    - RequestAPI : http://15.164.78.121/api/cards/{cardId}
+
+    - RequestBody
+
+        ```Json
+        {
+        	"destinationCol" : "To Do",
+        	"destinationRow" : "2"
+        }
+        ```
+
+    - ResponseBody
+
+        ```Json
+        {
+            "responseMessage": "Move data is Success",
+            "responseData": {
+                "id": 14,
+                "row": 2,
+                "title": "alexTitleNewChange",
+                "contents": "alexContentsNewChange",
+                "writer": "alex",
+                "deleted": false,
+                "writtenTime": "2020-04-16T13:16:41"
+            }
+        }
+        ```
+
+        
+
+7. DELETE CARD (카드 삭제)
+
+    - Method : DELETE
+
+    - RequestAPI : http://15.164.78.121/api/cards/{cardId}
+
+    - RequestBody : None
+
+    - ResponseBody
+
+        ```Json
+        {
+            "responseMessage": "Delete data is Success",
+            "responseData": {
+                "id": 14,
+                "row": 0,
+                "title": "alexTitleNewChange",
+                "contents": "alexContentsNewChange",
+                "writer": "alex",
+                "deleted": true,
+                "writtenTime": "2020-04-16T13:16:41"
+            }
+        }
+        ```
+
+    - 특이사항 : 삭제된 Card의 경우에는 row값을 0으로 해두었습니다.
