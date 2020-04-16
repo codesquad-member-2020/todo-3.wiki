@@ -103,8 +103,8 @@ Table| ID | colName | deleted | cards
 
     - Method : GET
 
-    - RequestAPI : http://15.164.78.121/api/columns/{columnId}
-    - EX) "To Do" column 요청 -> http://15.164.78.121/api/columns/1
+    - RequestAPI : http://15.164.78.121/api/columns/{columnName}
+    - EX) "To Do" column 요청 -> http://15.164.78.121/api/columns/Done
 
     - RequestBody : NONE
 
