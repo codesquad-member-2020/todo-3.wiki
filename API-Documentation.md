@@ -159,7 +159,7 @@ Table| ID | colName | deleted | cards
 
     - Method : POST
 
-    - RequestAPI : http://15.164.78.121/api/columns/{columnsId}/cards
+    - RequestAPI : http://15.164.78.121/api/columns/{columnId}/cards
 
     - RequestBody
 
