@@ -20,8 +20,6 @@ Table| ID | colName | deleted | cards
 
 # 20/04/16 API 문서 정리
 
-## 아직 서버에 올리지 않았습니다!!
-
 
 
 1. SHOW CARD (카드 전체 출력)
