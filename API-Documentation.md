@@ -20,7 +20,8 @@ Table| ID | colName | deleted | cards
 
 # 20/04/16 API 문서 정리
 
-
+<details markdown="1">
+<summary>1. 카드 전체 출력</summary>
 
 1. SHOW CARD (카드 전체 출력)
 
@@ -91,7 +92,12 @@ Table| ID | colName | deleted | cards
         }
         ```
 
+</details>
+
+
         
+<details markdown="1">
+<summary>2. 컬럼 별 출력</summary>
 
 2. SHOW COLUMN (컬럼 하나 출력)
 
@@ -126,8 +132,11 @@ Table| ID | colName | deleted | cards
             }
         }
         ```
+</details>
 
-        
+
+<details markdown="1">
+<summary>3. 토큰 발급 요청</summary>        
 
 3. REQUEST TOKEN (토큰 발급 요청)
 
@@ -152,7 +161,11 @@ Table| ID | colName | deleted | cards
         }
         ```
 
-        
+</details>        
+
+
+<details markdown="1">
+<summary>4. 카드 생성 요청</summary>
 
 4. ADD CARD (카드 생성)
 
@@ -187,7 +200,11 @@ Table| ID | colName | deleted | cards
         }
         ```
 
-        
+</details>           
+
+
+<details markdown="1">
+<summary>5. 카드 수정</summary>
 
 5. UPDATE CARD (카드 수정)
 
@@ -222,7 +239,11 @@ Table| ID | colName | deleted | cards
         }
         ```
 
-        
+</details>             
+
+
+<details markdown="1">
+<summary>6. 카드 이동</summary>
 
 6. MOVE CARD (카드 이동)
     - URL에 옴길 card의 id와 해당 card가 위치한 컬럼의 id를 URL에 넣어 요청
@@ -258,7 +279,10 @@ Table| ID | colName | deleted | cards
         }
         ```
 
-        
+</details>             
+
+<details markdown="1">
+<summary>7. 카드 삭제</summary>
 
 7. DELETE CARD (카드 삭제)
 
@@ -286,3 +310,6 @@ Table| ID | colName | deleted | cards
         ```
 
     - 특이사항 : 삭제된 Card의 경우에는 row값을 0으로 해두었습니다.
+
+
+</details>             
