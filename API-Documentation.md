@@ -167,7 +167,6 @@ Table| ID | colName | deleted | cards
 
         ```Json
         {
-            "colName" : "To Do",
             "title" : "title",
             "contents" : "contents"
         }
